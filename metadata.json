@@ -1,0 +1,9 @@
+{
+  "name": "Asamushi Telemetry",
+  "description": "Mobile-optimized field data entry application with offline support, GPS, and photo capabilities.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation"
+  ]
+}
